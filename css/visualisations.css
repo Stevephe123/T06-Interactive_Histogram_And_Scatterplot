@@ -1,16 +1,43 @@
 .responsive-svg-container {
-    width: 100%;
-    max-width: 1000px;
+    width: 90%;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    background-color: #fffaf4;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
 }
 
-@media screen and (max-width: 596px) {
-    .responsive-svg-container {
-        margin-bottom: 20px;
-    }
+svg {
+    width: 100%;
+    height: auto;
 }
 
 .axis-label {
-    font-family: 'Roboto', sans-serif;
-    font-size: 14px;
-    fill: #5a3e2b;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    fill: #4b2e05;
+}
+
+.legend text {
+    font-size: 13px;
+    font-weight: 500;
+    fill: #4b2e05;
+}
+
+.tooltip rect {
+    fill: #333;
+    fill-opacity: 0.85;
+    rx: 6;
+    ry: 6;
+    stroke: #fff;
+    stroke-width: 1;
+}
+
+.tooltip text {
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    fill: #fff;
+    text-anchor: middle;
+    font-weight: bold;
 }
